@@ -5,6 +5,7 @@ body {
     background-color: rgb(84, 65, 111);
     font-family: 'OWLKING', sans-serif;
     text-align: center;
+    cursor: url('touhou.png'), auto;
 }
 
 header, footer {
@@ -81,7 +82,7 @@ section {
 section h2 {
     margin: 0 0 12px;
     padding: 8px 28px;
-    font-size: 80px;
+    font-size: 2.4rem;
     background-color: rgba(162, 212, 232, 0.85);
     border-radius: 10px;
 }
@@ -153,6 +154,7 @@ figcaption {
     border: 7px solid #259eef;
     padding: 0.6px;
     transition: transform 0.4s ease;
+    cursor: url('bubble.png'), auto;
 }
 
 #left-drawer,
