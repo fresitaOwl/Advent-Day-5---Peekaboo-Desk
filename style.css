@@ -219,3 +219,19 @@ figcaption {
 #bottom-drawer:hover {
     transform: translateY(135px);
 }
+
+#tree {
+    height: 100%;
+    width: 30%;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+}
+
+#penguin {
+    height: 40%;
+    width: 20%;
+    position: absolute;
+    bottom: 65px;
+    left: 75px;
+}
