@@ -58,7 +58,7 @@ main {
     position: relative;
     width: 460px;
     height: 260px;
-    margin: 170px auto;
+    margin: 100px auto 60px;
 }
 
 section {
@@ -81,7 +81,7 @@ section {
 section h2 {
     margin: 0 0 12px;
     padding: 8px 28px;
-    font-size: 2.4rem;
+    font-size: 80px;
     background-color: rgba(162, 212, 232, 0.85);
     border-radius: 10px;
 }
@@ -131,6 +131,16 @@ figure img {
     margin-left: 5px;
 }
 
+#bottom-drawer img {
+    width: 20%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#bottom-drawer {
+    overflow: hidden;
+}
+
 figcaption {
     font-size: 0.8rem;
     margin-top: 4px;
@@ -145,34 +155,43 @@ figcaption {
     transition: transform 0.4s ease;
 }
 
-#top-drawer{
+#left-drawer,
+#right-drawer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#top-drawer {
     top: -24px;
     left: 85px;
     width: 300px;
     height: 185px;
-    padding-top: 20px;
+    padding-top: 30px;
+    padding-bottom: 32px;
     background-color: #1b6799;
 }
 
 #top-drawer:hover {
-    transform: translateY(-80px)
+    transform: translateY(-135px);
 }
 
-#left-drawer{
+#left-drawer {
     left: -24px;
     top: 25px;
     width: 220px;
     height: 210px;
-    padding-top: 20px;
+    padding-left: 30px;
+    padding-right: 32px;
     background-color: #1b6799;
 }
 
 #left-drawer:hover {
-    transform: translatex(-165px)
+    transform: translateX(-165px);
 }
 
 #right-drawer {
-    right: -24px;
+    right: -34px;
     top: 25px;
     width: 220px;
     height: 210px;
@@ -185,15 +204,16 @@ figcaption {
     transform: translateX(165px);
 }
 
-#bottom-drawer{
-    bottom: -90px;
+#bottom-drawer {
+    bottom: -34px;
     left: 85px;
     width: 300px;
     height: 185px;
-    padding-top: 20px;
+    padding-bottom: 50px;
+    padding-top: 32px;
     background-color: #1b6799;
 }
 
 #bottom-drawer:hover {
-    transform: translateY(80px)
+    transform: translateY(135px);
 }
